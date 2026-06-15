@@ -10,7 +10,7 @@ This is a simple recipe website built with plain HTML and CSS. It includes:
 
 ## What I learned
 
-- basic HTML structure and semantic tags
+- basic HTML structure and semantic tags including `strong>`and `em>` links via `<a>`and the href attribute, `<img>` with it's **src** attribute, lists via `<ul>`, `<ol>`, and `<li>`
 
 ## Notes
 
